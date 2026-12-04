@@ -1,24 +1,29 @@
 #include <Arduino.h>
 
-#define sensLuz A0
-#define ledPin 13
-
-int valorSensLuz = 0;
-int asEscuras = 200;
+const int sensor = 2;
 
 void setup() {
   Serial.begin(9600);
-  pinMode(ledPin, OUTPUT);
-  digitalWrite(ledPin, LOW);
 }
 
 void loop() {
-  valorSensLuz = analogRead(sensLuz);
-  Serial.println(valorSensLuz);
-  if (valorSensLuz < asEscuras) {
-    digitalWrite(ledPin, HIGH);
-  } else {
-    digitalWrite(ledPin, LOW);
+  pinMode(sensor, OUTPUT);
+
+  digitalWrite(sensor, LOW);
+  delayMicroseconds(2);
+
+  digitalWrite(sensor, HIGH);
+  delayMicroseconds(10);
+
+  digitalWrite(sensor, LOW);
+  pinMode(sensor, INPUT);
+
+  long duracao = pulseIn(sensor, HIGH, 30000);
+  float distancia = duracao * 0.0343 / 2;
+
+  if (duracao > 0) {
+    Serial.println(distancia);
   }
-  delay(1);
+
+  delay(50);
 }

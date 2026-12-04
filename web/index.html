@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#8bd4e8">
+    <title>Flap Sensor</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="game.js" defer></script>
+  </head>
+  <body>
+    <main class="page">
+      <header class="heading">
+        <div>
+          <p class="eyebrow">ARDUINO + WEB SERIAL</p>
+          <h1>Flap Sensor</h1>
+        </div>
+        <div class="serial-controls">
+          <span id="connection-status" class="status" role="status">Arduino not connected</span>
+          <button id="connect-button" class="connect-button" type="button">Connect Arduino</button>
+          <button id="disconnect-button" class="disconnect-button" type="button" hidden>Disconnect</button>
+        </div>
+      </header>
+
+      <section class="game-area" aria-label="Flap Sensor game">
+        <canvas id="game" width="480" height="640" aria-label="Flappy bird style game">
+          Your browser does not support canvas.
+        </canvas>
+        <div id="overlay" class="overlay">
+          <p class="eyebrow">A HAND-POWERED ARCADE GAME</p>
+          <h2 id="overlay-title">Ready?</h2>
+          <p id="overlay-message">Move your hand close to the sensor to flap.</p>
+          <button id="start-button" class="start-button" type="button">Start game</button>
+          <p class="keyboard-hint">You can also use Space or click.</p>
+        </div>
+      </section>
+
+      <footer>
+        <p>Connect the Arduino, then move your hand within 18 cm of the ultrasonic sensor.</p>
+        <p>Step back to 30 cm to arm the next flap.</p>
+      </footer>
+    </main>
+  </body>
+</html>
