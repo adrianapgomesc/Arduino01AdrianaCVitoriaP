@@ -1,58 +1,5 @@
 # Flappy Bird - Sensor de distância
 
-Jogo de navegador inspirado no jogo Flappy Bird, controlado por um gesto da mão - ou outra parte do cropo - detetado pelo sensor ultrassónico e enviado pelo Arduino Uno R3.
-
-## Componentes
-
-- Arduino Uno R3 e Base Shield
-- Sensor ultrassónico
-- Fios macho-macho
-- Cabo USB para ligar o Arduino ao computador
-
-
-## Ligações
-
-| Sensor ultrassónico | Arduino Uno |
-|---------------------|-------------|
-| VCC | 5V |
-| GND | GND |
-| TRIG | D9 |
-| ECHO | D10 |
-
-## Como funciona
-
-O Arduino mede a distância continuamente. Quando uma mão se aproxima a 18 cm ou menos, envia `FLAP` pela porta série. O sensor só fica pronto para outro gesto depois de a mão se afastar para 30 cm ou mais. A página web lê essa mensagem e faz o pássaro bater as asas. Também é possível jogar com Espaço ou clicando no jogo.
-
-## Executar
-
-1. Abra este projeto no VS Code com a extensão PlatformIO.
-2. Monte as ligações acima.
-3. Faça upload do projeto para o Arduino Uno.
-4. Sirva a pasta `web` num servidor local. No VS Code, pode usar a extensão Live Server e abrir `web/index.html`. Em alternativa, a partir da pasta do projeto:
-
-   ```powershell
-   python -m http.server 8000 --directory web
-   ```
-
-5. Abra `http://localhost:8000` no Chrome ou Edge.
-6. Prima **Connect Arduino** e selecione a porta série do Uno. Não mantenha o Monitor Série aberto ao mesmo tempo.
-7. Coloque a mão diante do sensor e aproxime-a para fazer o pássaro subir.
-
-O jogo está em `web/`; a ligação série requer uma página servida em `localhost` e um navegador com suporte a Web Serial. Ajuste os limiares `flapDistanceCm` e `rearmDistanceCm` em `src/main.cpp` se a distância de deteção precisar de calibração.
-
-## Ficheiros
-
-- `src/main.cpp` — leitura do sensor e envio dos eventos `FLAP`.
-- `web/index.html`, `web/style.css`, `web/game.js` — jogo e ligação à porta série.
-
-## Uso de IA
-
-O Copilot foi usado como apoio na criação do código e desta documentação. Teste o circuito e ajuste os limiares ao sensor usado.
-
-
-
-# Flappy Bird - Sensor de distância
-
 > Jogo de navegador inspirado no jogo Flappy Bird, controlado por um gesto da mão - ou outra parte do cropo - detetado pelo sensor ultrassónico e enviado pelo Arduino Uno R3.
 
 ![Fotografia principal do protótipo](media/foto-principal.jpg)
@@ -107,31 +54,23 @@ O Copilot foi usado como apoio na criação do código e desta documentação. T
 
 | Pino do Arduino | Ligado a |
 |-----------------|----------|
-| [A0] | [sinal do LDR] |
-| [13] | [LED] |
-| 5V / GND | [alimentação] |
+| D2 | Sinal do sensor ultrassónico (porta digital D2 da Base Shield) |
+| 5V | Alimentação do sensor ultrassónico |
+| GND | Terra (GND) do sensor ultrassónico |
 
 ## d) MCU + Algoritmo
 
 ### Como funciona
 
-[Explicar a lógica: o que acontece no `setup()` (uma vez) e a cada volta do `loop()`. Pode ser texto, fluxograma ou pseudocódigo.]
+O código começa por executar a função setup(), que é chamada apenas uma vez e serve para iniciar a comunicação série entre o Arduino e o computador, com uma velocidade de 9600 baud. Depois, a função loop() é executada continuamente: o Arduino configura o pino 2 como saída para enviar um impulso ultrassónico e, de seguida, como entrada para receber o sinal refletido pelo objeto (neste caso, a mão do jogador). Através da função pulseIn(), mede o tempo que o sinal demora a regressar e calcula a distância da mão ao sensor em centímetros. Se o sensor receber um sinal válido (duracao > 0), envia o valor da distância para o computador através da comunicação série, permitindo que o jogo Flappy Bird em p5.js interprete esse valor. Assim, SE a distância da mão atingir o valor definido como limiar no p5.js, ENTÃO o pássaro sobe; SENÃO, o pássaro continua a cair devido à gravidade do jogo.
+
+O Arduino mede a distância continuamente. Quando uma mão se aproxima a 18 cm ou menos, envia FLAP pela porta série. O sensor só fica pronto para outro gesto depois de a mão se afastar para 30 cm ou mais. A página web lê essa mensagem e faz o pássaro bater as asas. Também é possível jogar com Espaço ou clicando no jogo.
 
 ```text
-SE [condição, ex.: valor do sensor < limiar]
-ENTÃO [ação, ex.: liga o LED]
-SENÃO [ação, ex.: desliga o LED]
+SE a duração do sinal recebido pelo sensor for superior a 0 (duracao > 0),
+ENTÃO o Arduino calcula a distância da mão ao sensor e envia o valor para o computador através da comunicação série.
+SENÃO, não envia nenhum valor e continua a repetir o processo de medição.
 ```
-
-### Calibração
-
-[Valores lidos no Serial Monitor e limiares escolhidos.]
-
-| Situação | Valor lido |
-|----------|-----------:|
-| [ex.: luz ambiente] | [ ] |
-| [ex.: sensor tapado] | [ ] |
-| **Limiar escolhido** | **[ ]** |
 
 ### Código
 
