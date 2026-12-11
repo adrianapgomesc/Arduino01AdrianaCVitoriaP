@@ -65,7 +65,7 @@ O Copilot foi usado como apoio na criação do código e desta documentação. T
 
 ## a) Conceito / Motivação
 
-[Pensámos em adaptar o jogo do Falppy Bird, destinado principalmente para pessoas que gostam de jogar. ePorquê este objeto? Para quem? O que deve provocar em quem o usa? Descrever a intenção — um propósito (resolver, ajudar, informar) ou uma intenção artística/expressiva. 1 a 2 parágrafos.]
+[Pensámos em adaptar o jogo do Flappy Bird, destinado principalmente para pessoas que gostam de jogar. A um nível mais avançado pensámos que poderia ter 2 vertentes interessantes: para pessoas com pouca mobilidade, conseguem jogar apenas com o movimento da cabeça, por exemplo. Outra vertente seria para as pessoas conseguirem exercitar, como por exemplo os mais velhos: é um jogo simples - quando jogado no telemóvel damos apenas uns cliques no ecrã. Se aplicado a uma escala maior, poderia até ser jogado com o prórprio movimento do corpo em si, acabando por se tornar num exercício físico. 
 
 ## b) Referências
 
@@ -83,18 +83,18 @@ O Copilot foi usado como apoio na criação do código e desta documentação. T
 | Componente | Quantidade | Função no projeto | Input / Output |
 |------------|-----------:|-------------------|----------------|
 | Arduino UNO | 1 | Microcontrolador (MCU) | — |
-| [ex.: LDR + resistência 10 kΩ] | [1] | [o que sente] | Input |
-| [ex.: LED + resistência 220 Ω] | [1] | [o que faz] | Output |
-| [ex.: breadboard, fios, cabo USB] | [—] | [ligações e alimentação] | — |
+| Base Shield | 1 | Microcontrolador (MCU) | — |
+| Sensor ultrassónico | 1 | provoca movimento | Input |
+| Ecrã Computador | 1 | vemos o resultado do movimento perante o sensor | Output |
+| Grove 4 pinos macho-macho, cabo USB | 1 cada | Ligações e alimentação | — |
 
 ### Ligação ao computador (se existir)
 
-[Apagar esta secção se o projeto não usar o computador.]
 
 | Sentido | O que circula pela porta série | Exemplo |
 |---------|--------------------------------|---------|
-| Computador → Arduino (input) | [ex.: tecla premida, volume do microfone, dados da webcam] | [o que provoca no objeto] |
-| Arduino → Computador (output) | [ex.: valor do sensor enviado com `Serial.println()`] | [o que aparece no ecrã / projetor / som] |
+| Computador → Arduino (input) | interação com sensor ultrassónico | distância de algo perante o sensor |
+| Arduino → Computador (output) | valor do sensor enviado com `Serial.println()` | no ecrã do computador, o pássaro do Flappy Bird move-se em medida da distância de X sobre o sensor |
 
 - **Sketch p5.js:** [link para o repositório]
 - **GitHub Pages:** [link para a página]
