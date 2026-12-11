@@ -1,6 +1,6 @@
 # Flappy Bird - Sensor de distância
 
-> Jogo de navegador inspirado no jogo Flappy Bird, controlado por um gesto da mão - ou outra parte do cropo - detetado pelo sensor ultrassónico e enviado pelo Arduino Uno R3.
+> Jogo de navegador inspirado no jogo Flappy Bird, controlado por um gesto da mão - ou outra parte do corpo - detetado pelo sensor ultrassónico e enviado pelo Arduino Uno R3.
 
 ![Fotografia principal do protótipo](media/foto-principal.jpg)
 
