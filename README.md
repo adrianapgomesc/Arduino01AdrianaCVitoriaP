@@ -62,13 +62,11 @@
 
 ### Como funciona
 
-O código começa por executar a função setup(), que é chamada apenas uma vez e serve para iniciar a comunicação série entre o Arduino e o computador, com uma velocidade de 9600 baud. Depois, a função loop() é executada continuamente: o Arduino configura o pino 2 como saída para enviar um impulso ultrassónico e, de seguida, como entrada para receber o sinal refletido pelo objeto (neste caso, a mão do jogador). Através da função pulseIn(), mede o tempo que o sinal demora a regressar e calcula a distância da mão ao sensor em centímetros. Se o sensor receber um sinal válido (duracao > 0), envia o valor da distância para o computador através da comunicação série, permitindo que o jogo Flappy Bird em p5.js interprete esse valor. Assim, SE a distância da mão atingir o valor definido como limiar no p5.js, ENTÃO o pássaro sobe; SENÃO, o pássaro continua a cair devido à gravidade do jogo.
-
-O Arduino mede a distância continuamente. Quando uma mão se aproxima a 18 cm ou menos, envia FLAP pela porta série. O sensor só fica pronto para outro gesto depois de a mão se afastar para 30 cm ou mais. A página web lê essa mensagem e faz o pássaro bater as asas. Também é possível jogar com Espaço ou clicando no jogo.
+O código começa por executar a função setup(), que é chamada apenas uma vez e serve para iniciar a comunicação série entre o Arduino e o computador. A função loop() é executada continuamente: o Arduino configura o pino 2 como saída para enviar um impulso ultrassónico e, de seguida, como entrada para receber o sinal refletido pelo objeto (por exemplo a mão de quem está a jogar). Através da função pulseIn(), mede o tempo que o sinal demora a regressar e calcula a distância da X ao sensor em centímetros. Se o sensor receber um sinal válido (duracao > 0), envia o valor da distância para o computador através da comunicação série, permitindo que o jogo interprete esse valor Deste modo, o pássaro sobe e desce, variando pelos centímetros de distância. Parando de receber essa informação, o pássaro cai.
 
 ```text
 SE a duração do sinal recebido pelo sensor for superior a 0 (duracao > 0),
-ENTÃO o Arduino calcula a distância da mão ao sensor e envia o valor para o computador através da comunicação série.
+ENTÃO o Arduino calcula a distância de X ao sensor e envia o valor para o computador através da comunicação série.
 SENÃO, não envia nenhum valor e continua a repetir o processo de medição.
 ```
 
