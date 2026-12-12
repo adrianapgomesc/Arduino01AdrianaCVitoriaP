@@ -2,7 +2,8 @@
 
 > Jogo de navegador inspirado no jogo Flappy Bird, controlado por um gesto da mão - ou outra parte do corpo - detetado pelo sensor ultrassónico e enviado pelo Arduino Uno R3.
 
-(media/arduino_prototipo.jpeg)
+
+![alt text](image.png)
 
 **Dupla:** Adriana Cardoso · M. Vitória Pina\
 **Turma:** Turma L\
