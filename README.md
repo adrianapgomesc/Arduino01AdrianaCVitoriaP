@@ -84,9 +84,7 @@ O código está em [`src/main.cpp`](src/main.cpp) (projeto PlatformIO) e está c
 
 ## Registo do protótipo
 
-[Fotografias do protótipo e vídeo de demonstração (máx. 60 s).]
-
-![Protótipo em uso](media/prototipo-01.jpg)
+![alt text](arduino_pc.jpeg)
 
 **Vídeo:** [link para YouTube / Vimeo, ou ficheiro em `media/`]
 
