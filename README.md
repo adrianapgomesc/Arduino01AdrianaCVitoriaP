@@ -86,7 +86,8 @@ O código está em [`src/main.cpp`](src/main.cpp) (projeto PlatformIO) e está c
 
 ![alt text](arduino_pc.jpeg)
 
-**Vídeo:** [link para YouTube / Vimeo, ou ficheiro em `media/`]
+**Vídeo:**
+https://youtu.be/hz4PrGb4Y1c?is=M9qZvpgs4u60xTpr
 
 ## Processo
 
