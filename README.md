@@ -49,9 +49,7 @@
 
 ## Esquema do circuito
 
-[Esquema desenhado (Tinkercad, Fritzing ou à mão) e/ou fotografia legível da montagem. Indicar os pinos usados.]
-
-![Esquema do circuito](media/esquema.png)
+![alt text](arduino_montagem.jpeg)
 
 | Pino do Arduino | Ligado a |
 |-----------------|----------|
