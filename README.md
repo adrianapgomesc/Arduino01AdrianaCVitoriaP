@@ -97,7 +97,7 @@ O código está em [`src/main.cpp`](src/main.cpp) (projeto PlatformIO) e está c
 
 ## Uso de IA
 
-[Que ferramentas de IA foram usadas (ChatGPT, Claude, Copilot…) e para quê. Indicar que partes do código ou do texto foram geradas ou assistidas. Se não foi usada, escrever «Não foi usada IA».]
+Usámos o ChatGPT Plus para nos ajudar a compreender que componentes precisávamos para construir o Arduino, e que peças precisávamos de montar. Na parte do index.html recorremos também ao ChatGPT Plus para construir a parte estética.
 
 ---
 
