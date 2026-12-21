@@ -72,7 +72,7 @@ O código está em [`src/main.cpp`](src/main.cpp) (projeto PlatformIO) e está c
 ## e) Referências técnicas
 
 
-- **Target Distance Game with Arduino, HC-SR04 & Python https://www.hackster.io/saya30459/target-distance-game-with-arduino-hc-sr04-python-6d3710** — através deste projeto, retirámos a ideia de usar o sensor de distância para controlar o pássaro do Flappy Bird. Foi também um ponto de partida para compreender os componentes finais para montar o circuito.
+- **Target Distance Game with Arduino, HC-SR04 & Python https://www.hackster.io/saya30459/target-distance-game-with-arduino-hc-sr04-python-6d3710** - através deste projeto, retirámos a ideia de usar o sensor de distância para controlar o pássaro do Flappy Bird. Foi também um ponto de partida para compreender os componentes finais para montar o circuito.
 
 ## Registo do protótipo
 
@@ -83,7 +83,8 @@ https://youtu.be/hz4PrGb4Y1c?is=M9qZvpgs4u60xTpr
 
 ## Processo
 
-- 
+- Inicialmente tivemos dificuldade a perceber os componentes, mesmo com a ajuda do ChatGPT, mas com a Base Shield conseguimos que ficasse mais simples.
+- A estética do jogo também passou por várias hipóteses até chegar ao final. Com a inspiração nos jogos de arcada chegámos a um que gostássemos.
 
 ## Uso de IA
 
