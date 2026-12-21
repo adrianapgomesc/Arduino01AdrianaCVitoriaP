@@ -17,7 +17,7 @@
 
 ## b) Referências
 
-- **[Real-Life, Playable Version of “Flappy Bird” Inside a Box]** — https://www.instructables.com/Real-Life-Playable-Version-Of-Flappy-Bird-Inside-A - como queríamos recriar um jogo, comecámos a ver referências de jogos. Achámos que o Flappy Bird, por ser um jogo simples mas intemporal, fazia todo sentido: mas invés de ser um sensor de toque, ser um sensor de distância.
+- **Real-Life, Playable Version of “Flappy Bird” Inside a Box https://www.instructables.com/Real-Life-Playable-Version-Of-Flappy-Bird-Inside-A** - como queríamos recriar um jogo, comecámos a ver referências de jogos. Achámos que o Flappy Bird, por ser um jogo simples mas intemporal, fazia todo sentido: mas invés de ser um sensor de toque, ser um sensor de distância.
 
 
 ## c) Inputs / Outputs
@@ -71,10 +71,8 @@ O código está em [`src/main.cpp`](src/main.cpp) (projeto PlatformIO) e está c
 
 ## e) Referências técnicas
 
-[Outros projetos e soluções semelhantes, tutoriais e documentação usados. Para cada um: link + o que foi aproveitado.]
 
-- **[Título do tutorial / projeto](https://link)** — [o que foi aproveitado: circuito, parte do código, biblioteca…]
-- **[Título do tutorial / projeto](https://link)** — [o que foi aproveitado]
+- **Target Distance Game with Arduino, HC-SR04 & Python https://www.hackster.io/saya30459/target-distance-game-with-arduino-hc-sr04-python-6d3710** — através deste projeto, retirámos a ideia de usar o sensor de distância para controlar o pássaro do Flappy Bird. Foi também um ponto de partida para compreender os componentes finais para montar o circuito.
 
 ## Registo do protótipo
 
@@ -85,10 +83,7 @@ https://youtu.be/hz4PrGb4Y1c?is=M9qZvpgs4u60xTpr
 
 ## Processo
 
-[Dificuldades, iterações e decisões: o que não funcionou à primeira, o que mudou e porquê. Possível articulação com o projeto (com)FORMA.]
-
-- **Iteração 1:** [ ]
-- **Iteração 2:** [ ]
+- 
 
 ## Uso de IA
 
