@@ -17,9 +17,7 @@
 
 ## b) Referências
 
-[Referências conceptuais, artísticas e de design que sustentam o conceito. Para cada uma: link ou imagem + uma frase sobre o que se retira dela.]
-
-- **[Real-Life, Playable Version of “Flappy Bird” Inside a Box] — https://www.instructables.com/Real-Life-Playable-Version-Of-Flappy-Bird-Inside-A - como queríamos recriar um jogo, comecámos a ver referências de jogos. Achámos que o Flappy Bird, por ser um jogo simples mas intemporal, fazia todo sentido: mas invés de ser um sensor de toque, ser um sensor de distância.
+- **[Real-Life, Playable Version of “Flappy Bird” Inside a Box]** — https://www.instructables.com/Real-Life-Playable-Version-Of-Flappy-Bird-Inside-A - como queríamos recriar um jogo, comecámos a ver referências de jogos. Achámos que o Flappy Bird, por ser um jogo simples mas intemporal, fazia todo sentido: mas invés de ser um sensor de toque, ser um sensor de distância.
 
 
 ## c) Inputs / Outputs
